@@ -1,0 +1,179 @@
+/* ------------------------------
+   GENERAL
+------------------------------ */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background: linear-gradient(45deg, rgb(255, 0, 0), rgb(0, 0, 255));
+    color: #eee;
+    line-height: 1.5;
+}
+
+.container {
+    width: 90%;
+    max-width: 1300px;
+    margin: auto;
+    padding: 2rem 0;
+}
+
+/* ------------------------------
+   HEADER
+------------------------------ */
+.header {
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.header h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.8rem;
+    color: #f5f5f5;
+    letter-spacing: 1px;
+}
+
+.subtitle {
+    font-size: 1rem;
+    color: #ffffff;
+    margin-top: .4rem;
+}
+
+/* ------------------------------
+   GALLERY GRID
+------------------------------ */
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 1.7rem;
+    background: linear-gradient(135deg, rgba(0, 0, 0, 0.459), rgba(0, 0, 0, 0.6));
+    padding: 2rem;
+    border-radius: 16px;
+}
+
+.gallery-item {
+    position: relative;
+    overflow: hidden;
+    border-radius: 14px;
+    height: 300px;
+    cursor: pointer;
+    background: #111;
+    box-shadow: 0 0 20px rgba(255, 0, 0, 0.1);
+}
+
+/* Imagen */
+.gallery-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform .6s ease, filter .4s ease;
+}
+
+/* Hover */
+.gallery-item:hover img {
+    transform: scale(1.12);
+    filter: brightness(0.65) contrast(1.2);
+}
+
+/* Item destacado */
+.featured {
+    height: 380px;
+}
+
+/* ------------------------------
+   OVERLAY
+------------------------------ */
+
+.overlay {
+    position: absolute;
+    bottom: 0;
+    background: linear-gradient(transparent, rgba(0, 0, 0, 0.85));
+    width: 100%;
+    padding: 1.2rem;
+    color: #fff;
+    opacity: 0;
+    transition: opacity .4s ease, transform .4s ease;
+    transform: translateY(20px);
+}
+
+.gallery-item:hover .overlay {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.overlay h3 {
+    font-size: 1.4rem;
+    margin-bottom: .2rem;
+    font-weight: 600;
+}
+
+.overlay p {
+    font-size: .9rem;
+    color: #ccc;
+}
+
+/* ------------------------------
+   EXPLANATION SECTION
+------------------------------ */
+
+.explanation {
+    margin-top: 4rem;
+    background: #111;
+    padding: 2rem;
+    border-radius: 12px;
+}
+
+.explanation h2 {
+    font-size: 1.9rem;
+    margin-bottom: 1rem;
+    font-family: 'Playfair Display', serif;
+    color: #fff;
+}
+
+.code-example {
+    background: #1b1b1b;
+    padding: 1rem;
+    border-radius: 12px;
+    margin-bottom: 2rem;
+    overflow-x: auto;
+    border-left: 4px solid #2600ff;
+}
+
+.code-example pre {
+    color: #e5e5e5;
+    font-size: .95rem;
+}
+
+.features-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 1.5rem;
+}
+
+.feature {
+    background: #1a1a1a;
+    padding: 1.2rem;
+    border-radius: 12px;
+    transition: .3s ease;
+}
+
+.feature:hover {
+    transform: translateY(-5px);
+    background: #222;
+}
+
+.feature h4 {
+    font-size: 1.2rem;
+    margin-bottom: .4rem;
+    color: #ffffff;
+}
+
+.feature p {
+    font-size: .9rem;
+    color: #bbb;
+}
+

@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Laptop Photo Gallery | CSS Grid Auto-fit</title>
+
+    <!-- Fuentes -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Playfair+Display:wght@600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <div class="container">
+
+        <!-- HEADER -->
+        <header class="header">
+            <h1>💻 Laptop Photo Gallery</h1>
+            <p class="subtitle">Galería responsive con <code>auto-fit</code> y <code>minmax()</code></p>
+        </header>
+
+        <!-- GALLERY -->
+        <section class="gallery">
+
+            <div class="gallery-item">
+                <img src="https://laptopmedia.com/wp-content/uploads/2024/12/5-26-680x383.jpg" alt="MacBook Pro 16">
+                <div class="overlay">
+                    <h3>MacBook Pro 16"</h3>
+                    <p>Apple M1 Pro • 32 GB RAM</p>
+                </div>
+            </div>
+
+            <div class="gallery-item featured">
+                <img src="https://laptopmedia.com/wp-content/uploads/2024/04/5-15.jpg" alt="Dell XPS 13">
+                <div class="overlay">
+                    <h3>Dell XPS 13</h3>
+                    <p>Intel i7 • 16 GB RAM</p>
+                </div>
+            </div>
+
+            <div class="gallery-item">
+                <img src="https://www.notebookcheck.org/uploads/tx_nbc2/spectre_01.jpg" alt="HP Spectre x360">
+                <div class="overlay">
+                    <h3>HP Spectre x360</h3>
+                    <p>Intel i7 • 16 GB RAM</p>
+                </div>
+            </div>
+
+            <div class="gallery-item">
+                <img src="https://sm.pcmag.com/t/pcmag_me/photo/default/02px9ydzfu4pbdkkqbx9jdk-20_gcaw.960.jpg" alt="Lenovo ThinkPad X1 Carbon">
+                <div class="overlay">
+                    <h3>Lenovo ThinkPad X1 Carbon</h3>
+                    <p>Intel i7 • 16 GB RAM</p>
+                </div>
+            </div>
+
+            <div class="gallery-item">
+                <img src="https://sm.pcmag.com/t/pcmag_me/review/a/asus-zenbo/asus-zenbook-14-oled-ux3405_1dtx.1920.jpg" alt="Asus ZenBook 14">
+                <div class="overlay">
+                    <h3>Asus ZenBook 14</h3>
+                    <p>AMD Ryzen 7 • 16 GB RAM</p>
+                </div>
+            </div>
+
+            <div class="gallery-item">
+                <img src="https://m.media-amazon.com/images/I/711jgF2LHPL._AC_SY355_.jpg" alt="Microsoft Surface Laptop 4">
+                <div class="overlay">
+                    <h3>Microsoft Surface Laptop 4</h3>
+                    <p>Intel i5 • 8 GB RAM</p>
+                </div>
+            </div>
+
+            <div class="gallery-item">
+                <img src="https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/22336712/cfaulkner_210228_4451_0005.jpg?quality=90&strip=all&crop=16.658536585366%2C0%2C66.682926829268%2C100&w=750" alt="Razer Blade 15">
+                <div class="overlay">
+                    <h3>Razer Blade 15</h3>
+                    <p>Intel i7 • 16 GB RAM</p>
+                </div>
+            </div>
+
+            <div class="gallery-item">
+                <img src="https://sm.pcmag.com/t/pcmag_au/review/a/acer-swift/acer-swift-3-2021_k8fp.1920.jpg" alt="Acer Swift 3">
+                <div class="overlay">
+                    <h3>Acer Swift 3</h3>
+                    <p>AMD Ryzen 5 • 8 GB RAM</p>
+                </div>
+            </div>
+
+            <div class="gallery-item featured">
+                <img src="https://cdn.mos.cms.futurecdn.net/Bh8krPBMdqVk2qsgPTfAsR-768-80.jpg.webp" alt="MacBook Air M1">
+                <div class="overlay">
+                    <h3>MacBook Air M1</h3>
+                    <p>Apple M1 • 8 GB RAM</p>
+                </div>
+            </div>
+
+            <div class="gallery-item">
+                <img src="https://samsung-bolivia.s3.amazonaws.com/product-family-item-image-image/square/product-family-item-image-image_sdr1S9KelpEXAIqR7nCT.png" alt="Samsung Galaxy Book Pro 360">
+                <div class="overlay">
+                    <h3>Samsung Galaxy Book Pro 360</h3>
+                    <p>Intel i5 • 8 GB RAM</p>
+                </div>
+            </div>
+
+            <div class="gallery-item">
+                <img src="https://m.media-amazon.com/images/S/aplus-media/vc/f29ce220-99c1-4c2b-872d-71a71219c057.__CR0,0,600,450_PT0_SX600_V1___.jpg" alt="Google Pixelbook Go">
+                <div class="overlay">
+                    <h3>Google Pixelbook Go</h3>
+                    <p>Intel i5 • 8 GB RAM</p>
+                </div>
+            </div>
+
+            <div class="gallery-item">
+                <img src="https://kaas.hpcloud.hp.com/PROD/v2/renderbinary/6489660/6489419/con-win-nb-p-weller-22c1-hp-envy-x360-laptop-15-ew0000-specification/con-nb-gidget-22c1-hp-envy-x360-15-es2000-product-image" alt="HP Envy x360">
+                <div class="overlay">
+                    <h3>HP Envy x360</h3>
+                    <p>Intel i7 • 16 GB RAM</p>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- EXPLANATION -->
+        <section class="explanation">
+            <h2>🎯 ¿Cómo Funciona Este Grid?</h2>
+
+            <div class="code-example">
+                <h3>CSS Grid con Auto-fit</h3>
+                <pre><code>.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 1.7rem;
+}</code></pre>
+            </div>
+
+            <div class="features-grid">
+                <div class="feature">
+                    <h4>🔄 Auto-fit</h4>
+                    <p>Las columnas se acomodan automáticamente.</p>
+                </div>
+
+                <div class="feature">
+                    <h4>📏 Minmax()</h4>
+                    <p>Define tamaño mínimo y máximo sin usar media queries.</p>
+                </div>
+
+                <div class="feature">
+                    <h4>🎨 Diseño fluido</h4>
+                    <p>La grilla ocupa todo el ancho disponible.</p>
+                </div>
+
+                <div class="feature">
+                    <h4>⚡ 100% Responsive</h4>
+                    <p>Funciona en móvil, tablet y escritorio.</p>
+                </div>
+            </div>
+        </section>
+
+    </div>
+</body>
+</html>
